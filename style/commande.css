@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+.contener{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+   
+}
+
+.cmd{
+    width: 60%;
+    max-height: 100%;
+    border-radius: 15px 12px 15px 12px;
+    background-color: rgb(230, 235, 232);
+    padding: 10px;
+    box-shadow: 0px 6px 2px 5px #887474;
+    margin-bottom: 20px;
+}
+
+.cmd label{
+    display: block;
+}
+
+.cmd input, .cmd select{
+    display: block;
+    padding: 10px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.cmd div{
+    margin-bottom: 10px;
+}
+
+.cmd h1{
+    text-align: center;
+}
